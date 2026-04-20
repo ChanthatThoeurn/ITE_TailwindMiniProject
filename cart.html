@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — ByteHub MNL</title>
+  <meta name="description" content="Review your ByteHub MNL shopping cart. Secure checkout, multiple payment options, free Metro Manila delivery on orders above ₱5,000.">
+  <link rel="canonical" href="https://bytehub.ph/cart.html">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+
+  <!-- Header -->
+  <div style="background:var(--color-surface-2);border-bottom:1px solid var(--color-border);padding:40px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 24px;">
+      <p style="font-size:12px;color:var(--color-muted);margin-bottom:8px;"><a href="index.html" style="color:var(--color-muted);text-decoration:none;">Home</a> / Cart</p>
+      <h1 style="font-size:36px;font-weight:800;letter-spacing:-0.02em;">Shopping Cart</h1>
+    </div>
+  </div>
+
+  <!-- ── CART LAYOUT ───────────────────────────────────────────────────────── -->
+  <section style="max-width:1280px;margin:0 auto;padding:40px 24px 80px;">
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:start;">
+      <!-- Cart items -->
+      <div>
+        <!-- Free delivery progress -->
+        <div style="background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:8px;padding:16px 20px;margin-bottom:24px;" id="delivery-banner">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span style="font-size:13px;color:var(--color-muted);">
+              <svg width="14" height="14" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24" style="vertical-align:middle;margin-right:4px;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              Add <strong id="delivery-remaining" style="color:var(--color-brand);">₱5,000</strong> more for free delivery
+            </span>
+            <span style="font-size:12px;color:var(--color-muted);">Metro Manila</span>
+          </div>
+          <div style="height:4px;background:var(--color-surface-4);border-radius:2px;overflow:hidden;">
+            <div id="delivery-bar" style="height:100%;background:var(--color-brand);border-radius:2px;width:0%;transition:width 0.4s;"></div>
+          </div>
+        </div>
+
+        <div id="cart-items">
+          <!-- Rendered by JS -->
+          <div style="text-align:center;padding:80px 24px;">
+            <div style="font-size:64px;margin-bottom:16px;">🛒</div>
+            <p style="font-family:var(--font-display);font-size:20px;font-weight:700;margin-bottom:8px;">Your cart is empty</p>
+            <p style="color:var(--color-muted);margin-bottom:24px;">Add some gear to get started.</p>
+            <a href="products.html" class="btn-primary">Browse products</a>
+          </div>
+        </div>
+
+        <!-- Continue shopping -->
+        <div style="margin-top:20px;">
+          <a href="products.html" class="btn-ghost">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Continue Shopping
+          </a>
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <div id="cart-summary">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY SHOP HERE ─────────────────────────────────────────────────────── -->
+  <section style="background:var(--color-surface-2);border-top:1px solid var(--color-border);padding:48px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;">
+        <div style="display:flex;align-items:flex-start;gap:14px;">
+          <div style="width:40px;height:40px;background:var(--color-brand-glow);border:1px solid var(--color-border-brand);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="18" height="18" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <p style="font-family:var(--font-display);font-weight:700;font-size:14px;margin-bottom:4px;">100% Authentic</p>
+            <p style="font-size:12px;color:var(--color-muted);">All products sourced from official PH distributors</p>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:14px;">
+          <div style="width:40px;height:40px;background:var(--color-brand-glow);border:1px solid var(--color-border-brand);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="18" height="18" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div>
+            <p style="font-family:var(--font-display);font-weight:700;font-size:14px;margin-bottom:4px;">Same-Day Delivery</p>
+            <p style="font-size:12px;color:var(--color-muted);">Order before 2PM, get it tonight — Metro Manila</p>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:14px;">
+          <div style="width:40px;height:40px;background:var(--color-brand-glow);border:1px solid var(--color-border-brand);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="18" height="18" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <div>
+            <p style="font-family:var(--font-display);font-weight:700;font-size:14px;margin-bottom:4px;">Installment Plans</p>
+            <p style="font-size:12px;color:var(--color-muted);">BDO, BPI, Metrobank — 0% interest up to 12 months</p>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:14px;">
+          <div style="width:40px;height:40px;background:var(--color-brand-glow);border:1px solid var(--color-border-brand);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="18" height="18" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+          </div>
+          <div>
+            <p style="font-family:var(--font-display);font-weight:700;font-size:14px;margin-bottom:4px;">14-Day Returns</p>
+            <p style="font-size:12px;color:var(--color-muted);">No questions asked, easy hassle-free returns</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Update delivery progress bar after cart renders
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+        const threshold = 5000;
+        const pct = Math.min(100, (subtotal / threshold) * 100);
+        const bar = document.getElementById('delivery-bar');
+        const rem = document.getElementById('delivery-remaining');
+        if (bar) bar.style.width = pct + '%';
+        if (rem) {
+          if (subtotal >= threshold) {
+            rem.textContent = '';
+            rem.closest('span').innerHTML = '<svg width="14" height="14" fill="none" stroke="var(--color-brand)" stroke-width="2" viewBox="0 0 24 24" style="vertical-align:middle;margin-right:4px;"><polyline points="20 6 9 17 4 12"/></svg> You qualify for <strong style="color:var(--color-brand);">FREE delivery!</strong>';
+          } else {
+            rem.textContent = '₱' + (threshold - subtotal).toLocaleString();
+          }
+        }
+      }, 100);
+    });
+  </script>
+</body>
+</html>
